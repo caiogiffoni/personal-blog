@@ -1,0 +1,83 @@
+/* Better system font stack */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Hero header gradient */
+.bg-custom-hero {
+  background: linear-gradient(160deg, #0f172a 0%, #1e293b 60%, #0f3460 100%);
+}
+
+/* Tighten the hero text */
+header h1 {
+  letter-spacing: -0.02em;
+}
+
+header h2 {
+  font-weight: 300;
+  letter-spacing: 0.01em;
+}
+
+/* Nav link refinement */
+nav a {
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  transition: opacity 0.15s ease;
+}
+
+nav a:hover {
+  opacity: 1;
+}
+
+/* Accent color for in-content links */
+.nested-links a,
+article a {
+  color: #4f46e5;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.nested-links a:hover,
+article a:hover {
+  color: #4338ca;
+  border-bottom-color: #4338ca;
+}
+
+/* Post card hover lift */
+.w-100.mb4.nested-copy-line-height {
+  border-radius: 6px;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.w-100.mb4.nested-copy-line-height:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+
+/* "Read more" button */
+.ba.b--moon-gray {
+  border-color: #4f46e5 !important;
+  color: #4f46e5 !important;
+  font-weight: 500;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.ba.b--moon-gray:hover {
+  background: #4f46e5 !important;
+  color: #fff !important;
+}
+
+/* Better post body line-height */
+.lh-copy {
+  line-height: 1.75;
+}
+
+/* Subtle separator in footer */
+footer {
+  border-top: 1px solid #e2e8f0;
+}
